@@ -2,14 +2,16 @@
   "ip": "185.158.151.103",
   "port": 22003,
   "online": true,
-  "players": 1,
+  "players": 3,
   "maxPlayers": 100,
   "playerNames": [
-    "Emre"
+    "Emre",
+    "memo",
+    "Sagopa"
   ],
   "playerNamesAvailable": true,
   "serverName": "MTA Türkiye ♥ BARUT GAMİNG FREEROAM ♥ [Araba/Drift/Klan/Turf/Tag/Drop/Ankara/Br/En]",
   "source": "MTA direct ASE UDP query",
   "countApproximate": false,
-  "checkedAt": "2026-11-29T15:11:16+00:00"
+  "checkedAt": "2026-11-29T15:53:06+00:00"
 }
