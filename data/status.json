@@ -4,10 +4,13 @@
   "online": true,
   "players": 2,
   "maxPlayers": 100,
-  "playerNames": [],
-  "playerNamesAvailable": false,
-  "serverName": "MTA Türkiye ♥ BARUT GAMİNG FREEROAM ♥ [Araba/Drift/Klan/Turf/Tag/Drop/Ankara/Br/En]",
-  "source": "MTA master server list (https://mtasa.com/api/)",
-  "countApproximate": true,
-  "checkedAt": "2026-12-05T12:14:17+00:00"
+  "playerNames": [
+    "HayLaZ",
+    "(JGK-T)MEHMET(U.C)"
+  ],
+  "playerNamesAvailable": true,
+  "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam] [TR/BR/EN/RU]",
+  "source": "MTA direct ASE UDP query",
+  "countApproximate": false,
+  "checkedAt": "2026-12-05T13:18:14+00:00"
 }
