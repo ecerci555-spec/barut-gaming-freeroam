@@ -2,15 +2,14 @@
   "ip": "185.158.151.103",
   "port": 22003,
   "online": true,
-  "players": 2,
+  "players": 1,
   "maxPlayers": 100,
   "playerNames": [
-    "Gokturk",
     "HayLaZ"
   ],
   "playerNamesAvailable": true,
-  "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam] [TR/BR/EN/RU]",
+  "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam/Araba/Karakter/Klan/Drift/TR/BR/EN/RU]",
   "source": "MTA direct ASE UDP query",
   "countApproximate": false,
-  "checkedAt": "2026-12-07T13:46:28+00:00"
+  "checkedAt": "2026-12-07T14:51:04+00:00"
 }
