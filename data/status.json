@@ -2,12 +2,14 @@
   "ip": "185.158.151.103",
   "port": 22003,
   "online": true,
-  "players": 0,
+  "players": 1,
   "maxPlayers": 100,
-  "playerNames": [],
-  "playerNamesAvailable": false,
+  "playerNames": [
+    "emre"
+  ],
+  "playerNamesAvailable": true,
   "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam/Araba/Karakter/Klan/Drift/TR/BR/EN/RU]",
-  "source": "MTA master server list (https://mtasa.com/api/)",
-  "countApproximate": true,
-  "checkedAt": "2026-12-09T12:38:39+00:00"
+  "source": "MTA direct ASE UDP query",
+  "countApproximate": false,
+  "checkedAt": "2026-12-09T14:28:36+00:00"
 }
