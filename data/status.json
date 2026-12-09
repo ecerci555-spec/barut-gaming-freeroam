@@ -5,17 +5,17 @@
   "players": 7,
   "maxPlayers": 100,
   "playerNames": [
-    "AZE",
-    "KRAL",
     "emre",
     "Mero",
+    "KRAL",
     "omer72",
+    "AZE",
     "garaoglan",
-    "NYZX"
+    "nurettin"
   ],
   "playerNamesAvailable": true,
   "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam/Araba/Karakter/Klan/Drift/TR/BR/EN/RU]",
   "source": "MTA direct ASE UDP query",
   "countApproximate": false,
-  "checkedAt": "2026-12-09T17:35:21+00:00"
+  "checkedAt": "2026-12-09T18:41:09+00:00"
 }
