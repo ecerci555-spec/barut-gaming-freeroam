@@ -5,12 +5,12 @@
   "players": 2,
   "maxPlayers": 200,
   "playerNames": [
-    "AZE",
-    "Sagopa"
+    "Sagopa",
+    "AZE"
   ],
   "playerNamesAvailable": true,
   "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam/Araba/Karakter/Klan/Drift/TR/BR/EN/RU]",
   "source": "MTA direct ASE UDP query",
   "countApproximate": false,
-  "checkedAt": "2026-12-13T00:41:39+00:00"
+  "checkedAt": "2026-12-13T02:24:28+00:00"
 }
