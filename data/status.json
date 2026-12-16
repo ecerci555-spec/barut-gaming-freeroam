@@ -2,16 +2,12 @@
   "ip": "185.158.151.103",
   "port": 22003,
   "online": true,
-  "players": 3,
+  "players": 0,
   "maxPlayers": 200,
-  "playerNames": [
-    "By.Relax",
-    "Flex",
-    "emre"
-  ],
+  "playerNames": [],
   "playerNamesAvailable": true,
   "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam/Araba/Karakter/Klan/Drift/TR/BR/EN/RU]",
   "source": "MTA direct ASE UDP query",
   "countApproximate": false,
-  "checkedAt": "2026-12-16T20:39:23+00:00"
+  "checkedAt": "2026-12-16T21:18:31+00:00"
 }
