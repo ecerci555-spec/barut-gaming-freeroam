@@ -4,10 +4,14 @@
   "online": true,
   "players": 3,
   "maxPlayers": 200,
-  "playerNames": [],
-  "playerNamesAvailable": false,
+  "playerNames": [
+    "emre",
+    "Montres",
+    "TackyTunnels49"
+  ],
+  "playerNamesAvailable": true,
   "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam/Araba/Karakter/Klan/Drift/TR/BR/EN/RU]",
-  "source": "MTA master server list (https://mtasa.com/api/)",
-  "countApproximate": true,
-  "checkedAt": "2026-12-19T11:36:12+00:00"
+  "source": "MTA direct ASE UDP query",
+  "countApproximate": false,
+  "checkedAt": "2026-12-19T12:03:20+00:00"
 }
