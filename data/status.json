@@ -2,15 +2,16 @@
   "ip": "185.158.151.103",
   "port": 22003,
   "online": true,
-  "players": 2,
+  "players": 3,
   "maxPlayers": 200,
   "playerNames": [
+    "TroxaMedia",
     "emre",
-    "burakctn"
+    "Arda_kirdar"
   ],
   "playerNamesAvailable": true,
   "serverName": "[TR] ❖ BARUT GAMING ❖ [Türkiye/Turk/Freeroam/Araba/Karakter/Klan/Drift/TR/BR/EN/RU]",
   "source": "MTA direct ASE UDP query",
   "countApproximate": false,
-  "checkedAt": "2026-12-27T08:36:51+00:00"
+  "checkedAt": "2026-12-27T15:37:04+00:00"
 }
